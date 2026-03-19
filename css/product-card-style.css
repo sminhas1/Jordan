@@ -1,0 +1,151 @@
+
+/* product-card-style.css */
+
+body {
+
+
+  background-color: black;
+}
+
+
+/* Product Card Styles */
+/* Container for the entire product card */
+
+.product-card {
+
+
+
+
+  width: 800px;
+  height: 500px;
+  background-color: white;
+  margin: 120px auto;
+  display: flex;
+}
+
+.left-img-col {
+
+
+
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+/* Image styling to cover the left column */
+.left-img-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Container for the product information on the right side */
+
+.right-info-col {
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+  color: black;
+}
+
+
+/* Styling for the product name, description, and other details */
+/* The product name is styled to be larger and more prominent, while the description and other details are styled for readability */
+
+.right-info-col h3 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+
+
+
+.right-info-col h5 {
+  font-size: 18px;
+  color: lightgray;
+  margin-bottom: 20px;
+}
+
+
+
+
+.right-info-col p {
+  font-size: 14px;
+  padding-left: 50px;
+  margin-bottom: 20px;
+}
+
+/* Container for available colors */
+
+
+.available-colors {
+  font-size: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+
+
+.black-color-container {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+}
+
+
+
+
+.red-color-container {
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+
+
+
+.white-color-container {
+  width: 20px;
+  height: 20px;
+  background-color: beige;
+  border-radius: 50%;
+  border: 1px solid lightgray;
+}
+
+/* Container for price and buy button */
+/* This section is styled to display the price and buy button side by si/
+de with some spacing */
+
+
+
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+
+
+.price h4 {
+  font-size: 32px;
+}
+
+
+
+.buy-btn {
+  width: 150px;
+  height: 40px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
